@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App & System Service Labels -->
+    <string name="app_name">Paliwalls</string>
+    <string name="music_service_label">Fondo Musical Paliwalls</string>
+
+    <!-- Common -->
+    <string name="common_done">Listo</string>
+    <string name="common_accept">Aceptar</string>
+    <string name="common_cancel">Cancelar</string>
+    <string name="common_save">Guardar</string>
+    <string name="common_close">Cerrar</string>
+    <string name="common_got_it">Entendido</string>
+    <string name="common_configure">Configurar</string>
+    <string name="common_lock">Bloqueo</string>
+    <string name="common_home">Inicio</string>
+    <string name="common_landscape">Horizontal</string>
+    <string name="common_portrait">Vertical</string>
+    <string name="common_lp_badge">H + V</string>
+    <string name="common_lp_badge_compact">H+V</string>
+
+    <!-- Language Picker -->
+    <string name="settings_language">Idioma</string>
+    <string name="language_dialog_title">Idioma de la aplicación</string>
+    <string name="language_system">Con el sistema</string>
+    <string name="language_system_desc">Sigue el idioma de Android (usa inglés en otros idiomas)</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_spanish_desc">Usar siempre la interfaz en español</string>
+    <string name="language_english">English</string>
+    <string name="language_english_desc">Usar siempre la interfaz en inglés</string>
+
+    <!-- Theme Picker -->
+    <string name="settings_theme">Tema</string>
+    <string name="theme_dialog_title">Tema de la aplicación</string>
+    <string name="theme_system">Con el sistema</string>
+    <string name="theme_system_desc">Sigue automáticamente el tema claro u oscuro de Android</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_light_desc">Usa siempre la interfaz clara con acentos de Material You</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="theme_dark_desc">Usa siempre la interfaz oscura con acentos de Material You</string>
+
+    <!-- Wake Animations -->
+    <string name="wake_soft_drop_title">Fundido suave (Soft Drop)</string>
+    <string name="wake_soft_drop_desc">Aparición gradual con un zoom sutil hacia adentro</string>
+    <string name="wake_pixel_ripple_title">Onda de Partículas (Pixel Ripple)</string>
+    <string name="wake_pixel_ripple_desc">Onda luminosa de partículas que recorre el fondo al encender</string>
+    <string name="wake_liquid_lens_title">Lente Líquida (Liquid Lens)</string>
+    <string name="wake_liquid_lens_desc">Burbuja de cristal líquido que refracta el fondo al encender</string>
+    <string name="wake_luma_bloom_title">Amanecer OLED (Luma Bloom)</string>
+    <string name="wake_luma_bloom_desc">Las zonas más luminosas despiertan primero desde negro puro con un suave halo OLED.</string>
+    <string name="wake_fluted_glass_title">Cristal Estriado (Fluted Glass)</string>
+    <string name="wake_fluted_glass_desc">Columnas verticales de cristal líquido que refractan tu fondo y se aplanan suavemente.</string>
+    <string name="wake_goofy_title">Goofy ah encendido</string>
+    <string name="wake_goofy_desc">Ugh... miralo por ti mismo</string>
+
+    <!-- Unlock Transitions -->
+    <string name="transition_crossfade_title">Crossfade Normal</string>
+    <string name="transition_crossfade_desc">Cambio limpio y directo entre bloqueo e inicio</string>
+    <string name="transition_blur_title">Fundido a Blur</string>
+    <string name="transition_blur_desc">Desenfoque progresivo y suave al desbloquear</string>
+    <string name="transition_pixel_sweep_title">Barrido de Partículas (Pixel Sweep)</string>
+    <string name="transition_pixel_sweep_desc">Barrido dinámico de partículas que revela el fondo</string>
+    <string name="transition_liquid_wave_title">Ola de Cristal (Liquid Wave)</string>
+    <string name="transition_liquid_wave_desc">Ondas concéntricas de cristal líquido desde la huella</string>
+    <string name="transition_liquid_pulse_title">Pulso de Cristal (Liquid Pulse)</string>
+    <string name="transition_liquid_pulse_desc">Pulso luminoso de cristal con brillo Material You desde la huella</string>
+    <string name="transition_goofy_title">Goofy ah trancision</string>
+    <string name="transition_goofy_desc">Ugh... miralo por ti mismo</string>
+
+    <!-- Weather Options -->
+    <string name="weather_off_title">Desactivado</string>
+    <string name="weather_off_desc">Sin efectos climáticos sobre el fondo de inicio</string>
+    <string name="weather_auto_title">Automático</string>
+    <string name="weather_auto_desc">Sincroniza el clima real de tu ubicación cada hora</string>
+    <string name="weather_sunny_title">Soleado</string>
+    <string name="weather_sunny_desc">Destellos cálidos y luz ambiental suave</string>
+    <string name="weather_foggy_title">Neblina</string>
+    <string name="weather_foggy_desc">Bruma atmosférica ligera desplazándose sobre el fondo</string>
+    <string name="weather_rainy_title">Lluvia</string>
+    <string name="weather_rainy_desc">Gotas de lluvia con refracción y profundidad 3D</string>
+    <string name="weather_stormy_title">Tormenta</string>
+    <string name="weather_stormy_desc">Lluvia intensa acompañada de relámpagos ocasionales</string>
+    <string name="weather_snowy_title">Nieve</string>
+    <string name="weather_snowy_desc">Copos de nieve cayendo suavemente con paralaje</string>
+    <string name="weather_pending">Pendiente</string>
+    <string name="weather_auto_summary">Automático • %1$s</string>
+
+    <!-- Music Background Styles -->
+    <string name="music_style_mesh_title">Malla de color</string>
+    <string name="music_style_mesh_desc">Colores de la portada anclados a los bordes con resplandor dinámico</string>
+    <string name="music_style_blur_title">Desenfoque clásico</string>
+    <string name="music_style_blur_desc">Portada difuminada uniformemente al estilo tradicional</string>
+
+    <!-- Main Hub & Shared Components -->
+    <string name="badge_tablet_lp">Tablet • H + V</string>
+    <string name="badge_foldable_cover">Plegable • Cerrado</string>
+    <string name="badge_foldable_inner">Plegable • Interno</string>
+    <string name="hub_current_wallpapers">Fondos actuales</string>
+    <string name="hub_scheduled_wallpapers">Fondos por horario</string>
+    <string name="hub_schedule_active_slot">Activo • Horario %1$d de %2$d</string>
+    <string name="hub_schedule_active_count">Activo • %1$d horarios configurados</string>
+    <string name="hub_schedule_inactive_desc">Cambia tus fondos automáticamente según la hora del día</string>
+    <string name="hub_charging_animation">Animación de carga</string>
+    <string name="hub_charging_animation_desc">Animación de partículas desde el puerto al conectar el cargador</string>
+    <string name="hub_unsaved_changes">Tienes cambios sin guardar</string>
+    <string name="hub_set_wallpaper">Establecer fondo de pantalla</string>
+    <string name="hub_save_changes">Guardar cambios</string>
+    <string name="hub_all_saved">Todo guardado</string>
+    <string name="dimming_off">Oscurecimiento: Desactivado</string>
+    <string name="dimming_percent">Oscurecimiento: %1$d%%</string>
+    <string name="dimming_keep_light_title">Mantener en Modo Claro</string>
+    <string name="dimming_keep_light_desc">Aplica este oscurecimiento también cuando el sistema está en tema claro</string>
+
+    <!-- Lock & Home Editors + Cropper -->
+    <string name="editor_lock_title">Fondo de bloqueo</string>
+    <string name="editor_home_title">Fondo de inicio</string>
+    <string name="editor_editing_schedule">Editando Horario %1$d de %2$d</string>
+    <string name="editor_change_wallpaper">Cambiar fondo</string>
+    <string name="editor_adjust">Reajustar</string>
+    <string name="editor_wake_title">Animación de encendido</string>
+    <string name="editor_wake_desc">Efecto visual al encender la pantalla</string>
+    <string name="editor_music_title">Fondo musical</string>
+    <string name="editor_music_desc">Muestra la portada de la canción actual en la pantalla de bloqueo</string>
+    <string name="editor_transition_title">Transición</string>
+    <string name="editor_transition_desc">Efecto visual al desbloquear hacia la pantalla de inicio</string>
+    <string name="editor_transition_picker_title">Transición al inicio</string>
+    <string name="editor_weather_title">Efecto de clima</string>
+    <string name="editor_weather_desc">Capas climáticas y refracción sobre tu fondo</string>
+    <string name="editor_parallax_title">Deslizamiento entre páginas</string>
+    <string name="editor_parallax_desc">Desplaza suavemente el fondo y la refracción al cambiar de página</string>
+    <string name="editor_home_pages">Páginas en tu inicio</string>
+    <string name="editor_main_page">Página principal</string>
+    <string name="crop_title_default">Recortar fondo</string>
+    <string name="crop_title_step1">Paso 1/2: Recorte Horizontal</string>
+    <string name="crop_title_step2">Paso 2/2: Recorte Vertical</string>
+    <string name="crop_title_inner">Recortar (Pantalla interna)</string>
+    <string name="crop_load_error">No se pudo cargar la imagen</string>
+    <string name="crop_rotate">Rotar</string>
+    <string name="crop_center">Centrar</string>
+
+    <!-- Settings & Easter Egg -->
+    <string name="settings_title">Configuración</string>
+    <string name="settings_battery_saver_title">Ahorro de batería</string>
+    <string name="settings_battery_saver_desc" formatted="false">Reduce la velocidad de animaciones desde el 20% y pasa a crossfade desde el 15% para ahorrar batería</string>
+    <string name="settings_lite_mode_title">Modo ligero</string>
+    <string name="settings_lite_mode_desc">Optimiza la resolución interna de shaders y partículas para mantener fluidez en tablets y equipos de gama media-baja</string>
+    <string name="settings_export_title">Exportar configuraciones y fondos</string>
+    <string name="settings_export_desc">Guarda tus ajustes, fondos y horarios en un archivo .palisave</string>
+    <string name="settings_import_title">Importar configuraciones y fondos</string>
+    <string name="settings_import_desc">Restaura ajustes o fondos desde una copia .palisave</string>
+    <string name="settings_author">Por Patiux</string>
+    <string name="easter_egg_confirm">¡Gracias!</string>
+    <string name="easter_egg_message">¡Hola! Usuario. Esta es la primera app que subo públicamente, pensé en romper la 4ta pared y dejar este mensaje.\n\nSoy un estudiante de ingeniería de software y esta app inició como algo pequeño, solo para mí, pero con el tiempo tuve cada vez más ideas y me pareció bastante decente para llegar a publicarla! Pensé en cada aspecto de esta app, desde las animaciones hasta la propia interfaz, quise que sea perfecto!.. o casi, al menos.\n\nEspero que disfrutes de este live wallpaper y que pueda causar un impacto positivo en tu vida!, aunque sea solo con hacer tu wallpaper más bonito o agregarle animaciones. Y eso, ¡pienso agregar más animaciones, opciones y optimizarla!\n\nXOXO - Patiux</string>
+
+    <!-- Parameter Dialogs -->
+    <string name="dialog_transition_title">Ajustes de transición</string>
+    <string name="dialog_wake_title">Ajustes de encendido</string>
+    <string name="dialog_speed_ms">Velocidad: %1$d ms</string>
+    <string name="dialog_zoom_speed_ms">Velocidad de zoom: %1$d ms</string>
+    <string name="dialog_particle_speed_ms">Velocidad de partículas: %1$d ms</string>
+    <string name="dialog_zoom_intensity">Intensidad del zoom: %1$d%%</string>
+    <string name="dialog_particle_density">Cantidad de partículas: %1$d%%</string>
+    <string name="dialog_glass_intensity">Intensidad del cristal: %1$d%%</string>
+    <string name="dialog_weather_title">Ajustes de clima</string>
+    <string name="dialog_weather_auto_title">Cambio automático</string>
+    <string name="dialog_weather_auto_desc">Actualiza el clima cada hora sin usar GPS continuo</string>
+    <string name="dialog_weather_status">Ubicación: %1$s  •  Clima: %2$s</string>
+    <string name="dialog_weather_detecting">Detectando clima...</string>
+    <string name="dialog_weather_detect_once">Detectar ubicación una vez</string>
+    <string name="dialog_weather_manual_search">Búsqueda manual</string>
+    <string name="dialog_weather_city_hint">Escribe tu ciudad o distrito</string>
+    <string name="dialog_weather_select_location">Selecciona una ubicación:</string>
+    <string name="dialog_weather_animate_title">Animación al desbloquear</string>
+    <string name="dialog_weather_animate_desc">Anima el clima al desbloquear; si se apaga, queda fijo con efecto 3D al deslizar páginas</string>
+    <string name="weather_city_not_set">Sin configurar</string>
+    <string name="weather_no_location">Sin ubicación</string>
+    <string name="dialog_music_title">Ajustes de fondo musical</string>
+    <string name="dialog_music_cover_zoom">Zoom de portada: %1$d%%</string>
+    <string name="dialog_music_dimming">Oscurecimiento: %1$d%%</string>
+    <string name="dialog_music_bg_style">Estilo de fondo</string>
+    <string name="dialog_charging_title">Ajustes de carga</string>
+    <string name="dialog_charging_style">Estilo de animación</string>
+    <string name="charging_style_particles_title">Partículas (Pixel Ripple)</string>
+    <string name="charging_style_particles_desc">Partículas luminosas que recorren el borde desde el cargador</string>
+    <string name="charging_style_liquid_title">Ondas de Cristal (Liquid You)</string>
+    <string name="charging_style_liquid_desc">Ondas de cristal líquido con refracción y brillo Material You</string>
+    <string name="dialog_charging_wave_height">Altura de las ondas: %1$d%%</string>
+    <string name="dialog_charging_wave_height_desc">Alcance máximo desde el conector (hasta media pantalla)</string>
+    <string name="dialog_charging_edge_full">Cobertura del borde: Completo</string>
+    <string name="dialog_charging_edge_percent">Cobertura del borde: %1$d%%</string>
+    <string name="dialog_charging_port_side">Lado del conector USB-C (orientación natural):</string>
+    <string name="dialog_charging_port_side_desc">Al girar tu teléfono o tablet, la animación seguirá saliendo siempre desde el cable.</string>
+    <string name="port_bottom">Abajo</string>
+    <string name="port_right">Derecha</string>
+    <string name="port_top">Arriba</string>
+    <string name="port_left">Izquierda</string>
+    <string name="dialog_schedule_title">Horarios (Máx. 6 distintos)</string>
+    <string name="dialog_schedule_count">%1$d horarios</string>
+    <string name="dialog_schedule_time">Hora</string>
+    <string name="dialog_schedule_pick_time">Elegir hora (Horario %1$d)</string>
+    <string name="dialog_schedule_current">Actual</string>
+    <string name="dialog_unfold_title">Despliega tu pantalla interna</string>
+    <string name="dialog_unfold_message">Para que tu fondo se vea completo y sin recortes raros cuando abras tu plegable, primero debemos encuadrarlo con el tamaño de tu pantalla interna.\n\nCuando cierres el dispositivo, Paliwalls adaptará ese mismo fondo automáticamente a la pantalla externa sin deformarlo. ¡En cuanto lo despliegues se abrirá tu galería!</string>
+
+    <!-- PaliSave Dialogs & Errors -->
+    <string name="palisave_export_title">Exportar copia</string>
+    <string name="palisave_file_name">Nombre del archivo</string>
+    <string name="palisave_saved_as">Se guardará como: %1$s</string>
+    <string name="palisave_include_images">Incluir imágenes</string>
+    <string name="palisave_include_images_desc">Desactívalo para crear un preset ligero solo con configuraciones</string>
+    <string name="palisave_import_title">Importar desde \"%1$s\"</string>
+    <string name="palisave_cat_animations">Animaciones</string>
+    <string name="palisave_cat_animations_desc">Encendido, desbloqueo y carga</string>
+    <string name="palisave_cat_settings">Configuraciones</string>
+    <string name="palisave_cat_settings_desc">Música, clima, oscurecimiento, paralaje y rendimiento</string>
+    <string name="palisave_not_included">No incluido en esta copia</string>
+    <string name="palisave_cat_wallpapers">Fondos</string>
+    <string name="palisave_no_image">Sin imagen</string>
+    <string name="palisave_cat_schedules">Fondos por horario</string>
+    <string name="palisave_cat_schedules_desc">Reemplazará tus horarios actuales</string>
+    <string name="palisave_schedule_slot">Horario %1$d</string>
+    <string name="palisave_tamper_warning">Este .palisave fue descomprimido o modificado externamente. Aplícalo solo si confías en la fuente.</string>
+    <string name="palisave_progress_packing">Empacando copia...</string>
+    <string name="palisave_progress_packing_step">Empacando copia... (%1$d/%2$d)</string>
+    <string name="palisave_toast_saved">Copia guardada: %1$s</string>
+    <string name="palisave_toast_save_failed">No se pudo guardar la copia</string>
+    <string name="palisave_progress_analyzing">Analizando copia...</string>
+    <string name="palisave_error_invalid">Archivo .palisave inválido</string>
+    <string name="palisave_progress_applying">Aplicando copia...</string>
+    <string name="palisave_toast_applied_music_perm">Copia aplicada. Activa Fondo Musical en Bloqueo para otorgar permiso de notificaciones.</string>
+    <string name="palisave_toast_applied">Copia aplicada correctamente</string>
+    <string name="palisave_toast_apply_failed">Error al aplicar la copia</string>
+    <string name="palisave_error_open_dest">No se pudo abrir el archivo de destino</string>
+    <string name="palisave_error_save">Error al guardar la copia</string>
+    <string name="palisave_error_temp_dir">No se pudo crear la carpeta temporal</string>
+    <string name="palisave_error_read_selected">No se pudo leer el archivo seleccionado</string>
+    <string name="palisave_error_too_many_entries">El archivo contiene demasiados elementos</string>
+    <string name="palisave_error_disallowed_path">Archivo .palisave no válido (ruta no permitida)</string>
+    <string name="palisave_error_duplicate_entries">El archivo contiene entradas duplicadas</string>
+    <string name="palisave_error_invalid_path">Ruta de archivo inválida detectada</string>
+    <string name="palisave_error_max_size">El archivo excede el tamaño máximo permitido</string>
+    <string name="palisave_error_missing_manifest">El archivo no es una copia válida de Paliwalls (falta manifest.json)</string>
+    <string name="palisave_error_missing_prefs">El archivo no es una copia válida de Paliwalls (falta prefs.json)</string>
+    <string name="palisave_error_bad_format">Formato de copia inválido</string>
+    <string name="palisave_error_newer_version">Esta copia requiere una versión más reciente de Paliwalls</string>
+    <string name="palisave_error_read_file">No se pudo leer el archivo .palisave</string>
+    <string name="palisave_error_temp_missing">Los datos temporales de la copia ya no existen</string>
+    <string name="palisave_error_corrupt_image">Imagen dañada o con dimensiones no permitidas</string>
+    <string name="palisave_error_process_image">No se pudo procesar la imagen %1$s</string>
+    <string name="palisave_default_filename">copia.palisave</string>
+
+    <!-- Toasts & Weather Status Messages -->
+    <string name="toast_settings_saved">¡Configuración guardada! (ﾉ◕ヮ◕)ﾉ</string>
+    <string name="toast_crops_ready">¡Recortes horizontal y vertical listos! (ﾉ◕ヮ◕)ﾉ</string>
+    <string name="toast_read_image_failed">No se pudo leer la imagen seleccionada</string>
+    <string name="toast_pick_image_first">Elige una imagen primero para poder reajustarla</string>
+    <string name="toast_goofy_already">Ya desbloqueaste el modo goofy... no hay nada más allá 👀</string>
+    <string name="toast_goofy_2_taps">Estás a 2 toques de algo cuestionable...</string>
+    <string name="toast_goofy_1_tap">Un toque más y no hay vuelta atrás...</string>
+    <string name="toast_goofy_unlocked">¡Modo Goofy desbloqueado! Revisa tus animaciones</string>
+    <string name="toast_no_location_perm">Sin permiso de ubicación. ¡Puedes escribir tu ciudad abajo!</string>
+    <string name="toast_city_not_found">No encontré coincidencias para \'%1$s\'</string>
+    <string name="weather_msg_enable_location">Activa la Ubicación del celular un momento para detectarla (o búscala por nombre).</string>
+    <string name="weather_msg_no_signal">No se pudo obtener señal. Escribe tu distrito o ciudad abajo para guardarlo.</string>
+    <string name="weather_msg_detect_first">Primero detecta o busca una ubicación.</string>
+    <string name="weather_msg_connect_failed">No se pudo conectar al servicio del clima.</string>
+    <string name="weather_msg_updated">Clima actualizado: %1$s en %2$s</string>
+    <string name="weather_msg_read_failed">No se pudo leer el clima ahora mismo.</string>
+</resources>

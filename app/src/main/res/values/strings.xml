@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App & System Service Labels -->
+    <string name="app_name">Paliwalls</string>
+    <string name="music_service_label">Paliwalls Music Background</string>
+
+    <!-- Common -->
+    <string name="common_done">Done</string>
+    <string name="common_accept">Accept</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_save">Save</string>
+    <string name="common_close">Close</string>
+    <string name="common_got_it">Got it</string>
+    <string name="common_configure">Configure</string>
+    <string name="common_lock">Lock</string>
+    <string name="common_home">Home</string>
+    <string name="common_landscape">Landscape</string>
+    <string name="common_portrait">Portrait</string>
+    <string name="common_lp_badge">L + P</string>
+    <string name="common_lp_badge_compact">L+P</string>
+
+    <!-- Language Picker -->
+    <string name="settings_language">Language</string>
+    <string name="language_dialog_title">App language</string>
+    <string name="language_system">System default</string>
+    <string name="language_system_desc">Follows Android language (defaults to English for other languages)</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_spanish_desc">Always use the Spanish interface</string>
+    <string name="language_english">English</string>
+    <string name="language_english_desc">Always use the English interface</string>
+
+    <!-- Theme Picker -->
+    <string name="settings_theme">Theme</string>
+    <string name="theme_dialog_title">App theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_system_desc">Automatically follows Android\'s light or dark theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_light_desc">Always use the light interface with Material You accents</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_dark_desc">Always use the dark interface with Material You accents</string>
+
+    <!-- Wake Animations -->
+    <string name="wake_soft_drop_title">Soft Drop</string>
+    <string name="wake_soft_drop_desc">Gradual fade-in with a subtle inward zoom</string>
+    <string name="wake_pixel_ripple_title">Pixel Ripple</string>
+    <string name="wake_pixel_ripple_desc">Luminous particle wave sweeping across the wallpaper on wake</string>
+    <string name="wake_liquid_lens_title">Liquid Lens</string>
+    <string name="wake_liquid_lens_desc">Liquid glass bubble refracting the wallpaper on wake</string>
+    <string name="wake_luma_bloom_title">Luma Bloom</string>
+    <string name="wake_luma_bloom_desc">Brightest areas wake first from pure black with a soft OLED glow</string>
+    <string name="wake_fluted_glass_title">Fluted Glass</string>
+    <string name="wake_fluted_glass_desc">Vertical liquid glass columns refracting your wallpaper before flattening smoothly</string>
+    <string name="wake_goofy_title">Goofy ah wake</string>
+    <string name="wake_goofy_desc">Ugh... see it for yourself</string>
+
+    <!-- Unlock Transitions -->
+    <string name="transition_crossfade_title">Normal Crossfade</string>
+    <string name="transition_crossfade_desc">Clean, direct transition between lock and home screens</string>
+    <string name="transition_blur_title">Blur Fade</string>
+    <string name="transition_blur_desc">Smooth progressive blur when unlocking</string>
+    <string name="transition_pixel_sweep_title">Pixel Sweep</string>
+    <string name="transition_pixel_sweep_desc">Dynamic particle sweep revealing the home wallpaper</string>
+    <string name="transition_liquid_wave_title">Liquid Wave</string>
+    <string name="transition_liquid_wave_desc">Concentric liquid glass ripples from the fingerprint</string>
+    <string name="transition_liquid_pulse_title">Liquid Pulse</string>
+    <string name="transition_liquid_pulse_desc">Luminous glass pulse with Material You glow from the fingerprint</string>
+    <string name="transition_goofy_title">Goofy ah transition</string>
+    <string name="transition_goofy_desc">Ugh... see it for yourself</string>
+
+    <!-- Weather Options -->
+    <string name="weather_off_title">Off</string>
+    <string name="weather_off_desc">No weather effects over the home wallpaper</string>
+    <string name="weather_auto_title">Automatic</string>
+    <string name="weather_auto_desc">Syncs live local weather every hour</string>
+    <string name="weather_sunny_title">Sunny</string>
+    <string name="weather_sunny_desc">Warm glints and soft ambient sunlight</string>
+    <string name="weather_foggy_title">Foggy</string>
+    <string name="weather_foggy_desc">Light atmospheric mist drifting across the wallpaper</string>
+    <string name="weather_rainy_title">Rainy</string>
+    <string name="weather_rainy_desc">Refracting raindrops with 3D depth</string>
+    <string name="weather_stormy_title">Stormy</string>
+    <string name="weather_stormy_desc">Heavy rain with occasional lightning flashes</string>
+    <string name="weather_snowy_title">Snowy</string>
+    <string name="weather_snowy_desc">Softly falling snowflakes with parallax</string>
+    <string name="weather_pending">Pending</string>
+    <string name="weather_auto_summary">Automatic • %1$s</string>
+
+    <!-- Music Background Styles -->
+    <string name="music_style_mesh_title">Color mesh</string>
+    <string name="music_style_mesh_desc">Album art colors anchored to the edges with a dynamic glow</string>
+    <string name="music_style_blur_title">Classic blur</string>
+    <string name="music_style_blur_desc">Uniformly blurred album art in a classic style</string>
+
+    <!-- Main Hub & Shared Components -->
+    <string name="badge_tablet_lp">Tablet • L + P</string>
+    <string name="badge_foldable_cover">Foldable • Cover</string>
+    <string name="badge_foldable_inner">Foldable • Inner</string>
+    <string name="hub_current_wallpapers">Current wallpapers</string>
+    <string name="hub_scheduled_wallpapers">Scheduled wallpapers</string>
+    <string name="hub_schedule_active_slot">Active • Schedule %1$d of %2$d</string>
+    <string name="hub_schedule_active_count">Active • %1$d schedules configured</string>
+    <string name="hub_schedule_inactive_desc">Automatically switch wallpapers based on time of day</string>
+    <string name="hub_charging_animation">Charging animation</string>
+    <string name="hub_charging_animation_desc">Visual animation from the charging port when plugged in</string>
+    <string name="hub_unsaved_changes">You have unsaved changes</string>
+    <string name="hub_set_wallpaper">Set as wallpaper</string>
+    <string name="hub_save_changes">Save changes</string>
+    <string name="hub_all_saved">All saved</string>
+    <string name="dimming_off">Dimming: Off</string>
+    <string name="dimming_percent">Dimming: %1$d%%</string>
+    <string name="dimming_keep_light_title">Keep in Light Mode</string>
+    <string name="dimming_keep_light_desc">Apply this dimming even when the system uses light theme</string>
+
+    <!-- Lock & Home Editors + Cropper -->
+    <string name="editor_lock_title">Lock wallpaper</string>
+    <string name="editor_home_title">Home wallpaper</string>
+    <string name="editor_editing_schedule">Editing Schedule %1$d of %2$d</string>
+    <string name="editor_change_wallpaper">Change wallpaper</string>
+    <string name="editor_adjust">Adjust</string>
+    <string name="editor_wake_title">Wake animation</string>
+    <string name="editor_wake_desc">Visual effect when turning on the screen</string>
+    <string name="editor_music_title">Music background</string>
+    <string name="editor_music_desc">Shows the current song\'s cover art on the lock screen</string>
+    <string name="editor_transition_title">Transition</string>
+    <string name="editor_transition_desc">Visual effect when unlocking to the home screen</string>
+    <string name="editor_transition_picker_title">Home transition</string>
+    <string name="editor_weather_title">Weather effect</string>
+    <string name="editor_weather_desc">Weather layers and refraction over your wallpaper</string>
+    <string name="editor_parallax_title">Page scrolling</string>
+    <string name="editor_parallax_desc">Smoothly shifts the wallpaper and refraction as you swipe pages</string>
+    <string name="editor_home_pages">Home screen pages</string>
+    <string name="editor_main_page">Main page</string>
+    <string name="crop_title_default">Crop wallpaper</string>
+    <string name="crop_title_step1">Step 1/2: Landscape crop</string>
+    <string name="crop_title_step2">Step 2/2: Portrait crop</string>
+    <string name="crop_title_inner">Crop (Inner screen)</string>
+    <string name="crop_load_error">Couldn\'t load image</string>
+    <string name="crop_rotate">Rotate</string>
+    <string name="crop_center">Center</string>
+
+    <!-- Settings & Easter Egg -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_battery_saver_title">Battery saver</string>
+    <string name="settings_battery_saver_desc" formatted="false">Slows down animations below 20% and switches to crossfade below 15% to save battery</string>
+    <string name="settings_lite_mode_title">Lite mode</string>
+    <string name="settings_lite_mode_desc">Optimizes internal shader resolution and particles to stay smooth on tablets and mid/low-range devices</string>
+    <string name="settings_export_title">Export settings &amp; wallpapers</string>
+    <string name="settings_export_desc">Save your settings, wallpapers, and schedules to a .palisave file</string>
+    <string name="settings_import_title">Import settings &amp; wallpapers</string>
+    <string name="settings_import_desc">Restore settings or wallpapers from a .palisave backup</string>
+    <string name="settings_author">By Patiux</string>
+    <string name="easter_egg_confirm">Thanks!</string>
+    <!-- TODO: Paste your own personal English translation for the Easter Egg note below -->
+    <string name="easter_egg_message">¡Hola! Usuario. Esta es la primera app que subo públicamente, pensé en romper la 4ta pared y dejar este mensaje.\n\nSoy un estudiante de ingeniería de software y esta app inició como algo pequeño, solo para mí, pero con el tiempo tuve cada vez más ideas y me pareció bastante decente para llegar a publicarla! Pensé en cada aspecto de esta app, desde las animaciones hasta la propia interfaz, quise que sea perfecto!.. o casi, al menos.\n\nEspero que disfrutes de este live wallpaper y que pueda causar un impacto positivo en tu vida!, aunque sea solo con hacer tu wallpaper más bonito o agregarle animaciones. Y eso, ¡pienso agregar más animaciones, opciones y optimizarla!\n\nXOXO - Patiux</string>
+
+    <!-- Parameter Dialogs -->
+    <string name="dialog_transition_title">Transition settings</string>
+    <string name="dialog_wake_title">Wake settings</string>
+    <string name="dialog_speed_ms">Speed: %1$d ms</string>
+    <string name="dialog_zoom_speed_ms">Zoom speed: %1$d ms</string>
+    <string name="dialog_particle_speed_ms">Particle speed: %1$d ms</string>
+    <string name="dialog_zoom_intensity">Zoom intensity: %1$d%%</string>
+    <string name="dialog_particle_density">Particle density: %1$d%%</string>
+    <string name="dialog_glass_intensity">Glass intensity: %1$d%%</string>
+    <string name="dialog_weather_title">Weather settings</string>
+    <string name="dialog_weather_auto_title">Automatic updates</string>
+    <string name="dialog_weather_auto_desc">Updates weather hourly without continuous GPS usage</string>
+    <string name="dialog_weather_status">Location: %1$s  •  Weather: %2$s</string>
+    <string name="dialog_weather_detecting">Detecting weather...</string>
+    <string name="dialog_weather_detect_once">Detect location once</string>
+    <string name="dialog_weather_manual_search">Manual search</string>
+    <string name="dialog_weather_city_hint">Type your city or district</string>
+    <string name="dialog_weather_select_location">Select a location:</string>
+    <string name="dialog_weather_animate_title">Animate on unlock</string>
+    <string name="dialog_weather_animate_desc">Animates weather when unlocking; when off, stays static with 3D page-swipe depth</string>
+    <string name="weather_city_not_set">Not set</string>
+    <string name="weather_no_location">No location</string>
+    <string name="dialog_music_title">Music background settings</string>
+    <string name="dialog_music_cover_zoom">Cover zoom: %1$d%%</string>
+    <string name="dialog_music_dimming">Dimming: %1$d%%</string>
+    <string name="dialog_music_bg_style">Background style</string>
+    <string name="dialog_charging_title">Charging settings</string>
+    <string name="dialog_charging_style">Animation style</string>
+    <string name="charging_style_particles_title">Pixel Ripple</string>
+    <string name="charging_style_particles_desc">Luminous particles flowing along the edge from the charger</string>
+    <string name="charging_style_liquid_title">Liquid You</string>
+    <string name="charging_style_liquid_desc">Liquid glass waves with refraction and Material You glow</string>
+    <string name="dialog_charging_wave_height">Wave height: %1$d%%</string>
+    <string name="dialog_charging_wave_height_desc">Maximum reach from the port (up to half the screen)</string>
+    <string name="dialog_charging_edge_full">Edge coverage: Full</string>
+    <string name="dialog_charging_edge_percent">Edge coverage: %1$d%%</string>
+    <string name="dialog_charging_port_side">USB-C port side (natural orientation):</string>
+    <string name="dialog_charging_port_side_desc">When you rotate your phone or tablet, the animation always starts from the cable.</string>
+    <string name="port_bottom">Bottom</string>
+    <string name="port_right">Right</string>
+    <string name="port_top">Top</string>
+    <string name="port_left">Left</string>
+    <string name="dialog_schedule_title">Schedules (Max. 6)</string>
+    <string name="dialog_schedule_count">%1$d schedules</string>
+    <string name="dialog_schedule_time">Time</string>
+    <string name="dialog_schedule_pick_time">Pick time (Schedule %1$d)</string>
+    <string name="dialog_schedule_current">Current</string>
+    <string name="dialog_unfold_title">Unfold your inner screen</string>
+    <string name="dialog_unfold_message">So your wallpaper looks complete without awkward cropping when opened, we need to frame it on your inner screen first.\n\nWhen you close the device, Paliwalls will automatically adapt the same wallpaper to the cover screen without distortion. Your gallery will open as soon as you unfold!</string>
+
+    <!-- PaliSave Dialogs & Errors -->
+    <string name="palisave_export_title">Export backup</string>
+    <string name="palisave_file_name">File name</string>
+    <string name="palisave_saved_as">Will be saved as: %1$s</string>
+    <string name="palisave_include_images">Include images</string>
+    <string name="palisave_include_images_desc">Turn off to create a lightweight settings-only preset</string>
+    <string name="palisave_import_title">Import from \"%1$s\"</string>
+    <string name="palisave_cat_animations">Animations</string>
+    <string name="palisave_cat_animations_desc">Wake, unlock, and charging</string>
+    <string name="palisave_cat_settings">Settings</string>
+    <string name="palisave_cat_settings_desc">Music, weather, dimming, parallax, and performance</string>
+    <string name="palisave_not_included">Not included in this backup</string>
+    <string name="palisave_cat_wallpapers">Wallpapers</string>
+    <string name="palisave_no_image">No image</string>
+    <string name="palisave_cat_schedules">Scheduled wallpapers</string>
+    <string name="palisave_cat_schedules_desc">Will replace your current schedules</string>
+    <string name="palisave_schedule_slot">Schedule %1$d</string>
+    <string name="palisave_tamper_warning">This .palisave was unpacked or modified externally. Apply it only if you trust the source.</string>
+    <string name="palisave_progress_packing">Packing backup...</string>
+    <string name="palisave_progress_packing_step">Packing backup... (%1$d/%2$d)</string>
+    <string name="palisave_toast_saved">Backup saved: %1$s</string>
+    <string name="palisave_toast_save_failed">Couldn\'t save backup</string>
+    <string name="palisave_progress_analyzing">Analyzing backup...</string>
+    <string name="palisave_error_invalid">Invalid .palisave file</string>
+    <string name="palisave_progress_applying">Applying backup...</string>
+    <string name="palisave_toast_applied_music_perm">Backup applied. Enable Music Background in Lock settings to grant notification access.</string>
+    <string name="palisave_toast_applied">Backup applied successfully</string>
+    <string name="palisave_toast_apply_failed">Error applying backup</string>
+    <string name="palisave_error_open_dest">Couldn\'t open destination file</string>
+    <string name="palisave_error_save">Error saving backup</string>
+    <string name="palisave_error_temp_dir">Couldn\'t create temporary folder</string>
+    <string name="palisave_error_read_selected">Couldn\'t read selected file</string>
+    <string name="palisave_error_too_many_entries">File contains too many entries</string>
+    <string name="palisave_error_disallowed_path">Invalid .palisave file (path not allowed)</string>
+    <string name="palisave_error_duplicate_entries">File contains duplicate entries</string>
+    <string name="palisave_error_invalid_path">Invalid file path detected</string>
+    <string name="palisave_error_max_size">File exceeds the maximum allowed size</string>
+    <string name="palisave_error_missing_manifest">Not a valid Paliwalls backup (missing manifest.json)</string>
+    <string name="palisave_error_missing_prefs">Not a valid Paliwalls backup (missing prefs.json)</string>
+    <string name="palisave_error_bad_format">Invalid backup format</string>
+    <string name="palisave_error_newer_version">This backup requires a newer version of Paliwalls</string>
+    <string name="palisave_error_read_file">Couldn\'t read .palisave file</string>
+    <string name="palisave_error_temp_missing">Temporary backup data is no longer available</string>
+    <string name="palisave_error_corrupt_image">Corrupted image or unsupported dimensions</string>
+    <string name="palisave_error_process_image">Couldn\'t process image %1$s</string>
+    <string name="palisave_default_filename">backup.palisave</string>
+
+    <!-- Toasts & Weather Status Messages -->
+    <string name="toast_settings_saved">Settings saved! (ﾉ◕ヮ◕)ﾉ</string>
+    <string name="toast_crops_ready">Landscape and portrait crops ready! (ﾉ◕ヮ◕)ﾉ</string>
+    <string name="toast_read_image_failed">Couldn\'t read the selected image</string>
+    <string name="toast_pick_image_first">Pick an image first before adjusting it</string>
+    <string name="toast_goofy_already">You already unlocked goofy mode... there\'s nothing else beyond 👀</string>
+    <string name="toast_goofy_2_taps">You\'re 2 taps away from something questionable...</string>
+    <string name="toast_goofy_1_tap">1 more tap and there\'s no turning back...</string>
+    <string name="toast_goofy_unlocked">Goofy Mode unlocked! Check your animations</string>
+    <string name="toast_no_location_perm">No location permission. You can type your city below!</string>
+    <string name="toast_city_not_found">No matches found for \'%1$s\'</string>
+    <string name="weather_msg_enable_location">Turn on Location briefly to detect your city (or search by name).</string>
+    <string name="weather_msg_no_signal">Couldn\'t get a location fix. Type your district or city below to save it.</string>
+    <string name="weather_msg_detect_first">Detect or search for a location first.</string>
+    <string name="weather_msg_connect_failed">Couldn\'t connect to the weather service.</string>
+    <string name="weather_msg_updated">Weather updated: %1$s in %2$s</string>
+    <string name="weather_msg_read_failed">Couldn\'t fetch weather right now.</string>
+</resources>
